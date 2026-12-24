@@ -26,6 +26,7 @@ No more juggling five different tools for temperatures, overlays, soundboards an
 | 📱 **Phone Companion** | Pair your phone via QR code: sensor display, remote control and Wi-Fi bridge for photos, files and clipboard – no app store needed. |
 | 🖼️ **Smart Gallery** | Screenshots and clips from Desktop, Downloads, Steam, NVIDIA & co. collected automatically in one place. |
 | 📺 **IPTV Player** | Live TV, movies and series from your own M3U playlists and Xtream accounts – with TV guide, favorites and picture-in-picture. No channels included. |
+| 🪪 **Profile & Bio Page** | Design your own page with socials, links, backgrounds, effects and music, then publish it at `bmxhub.xyz/yourname` with one click. |
 | 🏠 **Smart Home & RGB** | Control lights, plugs, speakers and cameras on your home network – plus PC lighting via OpenRGB. |
 | 🌐 **Network & Router** | Throughput, the top 3 programs by download and upload, latency, speed test and every device on your home network at a glance. |
 | 🧰 **System Tools** | Quick Search (Alt + Space), storage analysis, autostart, processes, clipboard history and a Smart Dropzone for files. |
@@ -34,9 +35,10 @@ New here? On first launch, an **interactive tour** walks you through every area.
 
 ## Why BMX HUB?
 
-- 🔒 **Private:** Your settings, sounds, gallery and sensor values stay on your PC. You sign in with a username and password, no email needed. While running, BMX HUB reports your account and app version to our server every two minutes. No ads.
+- 🔒 **Private:** Your settings, sounds, gallery and sensor values stay on your PC. You sign in with a username and password, no email needed. While running, BMX HUB reports your account and app version to our server every two minutes. Beyond that, the server only holds what you submit yourself, such as your bio page or feedback. No ads.
 - 🔄 **Always up to date:** The built-in updater fetches new versions automatically, straight from here.
 - 🎨 **Your look:** Four dark themes and eight accent colors.
+- 🌐 **On the web:** Try the interactive demo at [bmxhub.xyz](https://bmxhub.xyz).
 - 🌍 **Multilingual:** English, Deutsch, Polski.
 
 ## Installation
