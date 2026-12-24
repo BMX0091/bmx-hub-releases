@@ -22,6 +22,7 @@ No more juggling five different tools for temperatures, overlays, soundboards an
 | --- | --- |
 | 📊 **Overview & Hardware Monitor** | Live CPU, GPU, RAM and drives – with temperatures, clock speeds, fans, history graphs and the top 3 programs behind each load. |
 | 🎮 **Gaming & Mini Overlay** | Detects running games automatically, shows session performance and adds a floating FPS/hardware overlay. |
+| 🪟 **Windows Design** | Color the taskbar or make it translucent, and replace the Windows volume display with your own flyouts for volume, media, Caps Lock and microphone. One click restores the Windows defaults. |
 | 🔊 **Soundboard** | Play your own sounds with a click or a global hotkey – they go straight into voice chat together with your voice. |
 | 📱 **Phone Companion** | Pair your phone via QR code: sensor display, remote control and Wi-Fi bridge for photos, files and clipboard – no app store needed. |
 | 🖼️ **Smart Gallery** | Screenshots and clips from Desktop, Downloads, Steam, NVIDIA & co. collected automatically in one place. |
